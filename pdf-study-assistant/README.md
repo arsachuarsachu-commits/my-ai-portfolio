@@ -1,7 +1,6 @@
 # PDF Study Assistant
 
-A Streamlit application that extracts text from an uploaded PDF and organizes it into revision points and flashcards.
-
+https://my-ai-portfolio-lye2qtx4czb4iph49qfets.streamlit.app
 ## Features
 - Upload a text-based PDF
 - Extract selectable PDF text
